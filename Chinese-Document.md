@@ -1,12 +1,12 @@
 ![Cloudopt Next](https://github.com/cloudoptlab/cloudopt-next/raw/master/logo.png)
 
-Cloudopt Next是基于kotlin、vertx的一个面向下一代的极其轻量级的微服务框架，您可以处理url的解析，数据的封装,Json的输出。从根本上减少开发时间、提升开发体验。Cloudopt Next吸收了[Spring Boot](https://github.com/spring-projects/spring-boot)、[JFinal](https://github.com/jfinal/jfinal)、[Resty](https://github.com/Dreampie/Resty)、[Vertx](https://github.com/vert-x3/vertx-web)等优秀项目的思想,不仅拥有非常好的开发体验还拥有着极低的学习曲线。
+Cloudopt Next是基于Kotlin、Vertx的一个面向下一代的极其轻量级的微服务框架，您可以处理Url的解析，数据的封装,Json的输出等等，从根本上减少开发时间、提升开发体验。Cloudopt Next吸收了[Spring Boot](https://github.com/spring-projects/spring-boot)、[JFinal](https://github.com/jfinal/jfinal)、[Resty](https://github.com/Dreampie/Resty)、[Vertx](https://github.com/vert-x3/vertx-web)等优秀项目的思想,不仅拥有非常好的开发体验还拥有着极低的学习曲线。
 
 **Cloudopt Next主要拥有以下特点：**
 
-- 极简设计，几乎0配置，与Spring Boot一样使用yml。
+- 极简设计，几乎零配置，与Spring Boot一样使用Yaml。
 - 脱离传统MVC，专业的事由专业的做。
-- 支持plugin体系，扩展性强。
+- 支持Plugin体系，扩展性强。
 - 不依赖Tomcat、Jetty。
 - 多视图支持，支持FreeMarker、Beetl等。
 - 同时支持Kotlin和Java开发。
